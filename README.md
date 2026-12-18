@@ -29,7 +29,7 @@ An interactive fracture and fatigue assessment of a semi-elliptical surface flaw
 
 - Flat plate under membrane loading only; bending is not active yet.
 - Stress intensity uses a Newman-Raju type shape factor; the reference stress is a simplified flat-plate expression, not the full BS 7910 Annex P solution.
-- The FAD uses the Level 2A curve. Before any use beyond demonstration, check the curve and solutions against the current edition of BS 7910.
+- The FAD curve is the Level 2A form: Kr = (1 − 0.14 Lr²) × [0.3 + 0.7 exp(−0.65 Lr⁶)], with a cut-off at Lr,max. Before any use beyond demonstration, check the curve and solutions against the current edition of BS 7910.
 - **For education and demonstration only. Do not use it for safety-critical decisions.**
 
 ### Built with
